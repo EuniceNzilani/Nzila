@@ -6,10 +6,16 @@
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "plugins": [
+      "expo-notifications",
+      "expo-dev-client",
+      "./plugins/withNzilaCall.js"
+    ],
     "ios": {
       "supportsTablet": true
     },
     "android": {
+      "package": "com.nzila.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,6 +25,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b50dccb1-331c-4040-abdb-68c841b035e7"
+      }
     }
   }
 }
