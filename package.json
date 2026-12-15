@@ -10,6 +10,8 @@
     "expo-notifications": "^58.1.11",
     "expo-status-bar": "~58.0.4",
     "expo-system-ui": "~58.0.7",
+    "express": "^5.3.0",
+    "mongodb": "^7.10.0",
     "nativewind": "^4.2.7",
     "nzila-call": "file:modules/nzila-call",
     "react": "19.3.0",
@@ -30,5 +32,18 @@
   "devDependencies": {
     "babel-preset-expo": "^58.0.22",
     "eas-cli": "^27.11.0"
-  }
+  },
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EuniceNzilani/Nzila.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/EuniceNzilani/Nzila/issues"
+  },
+  "homepage": "https://github.com/EuniceNzilani/Nzila#readme"
 }

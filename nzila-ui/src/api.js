@@ -1,4 +1,4 @@
-const BASE_URL=(process.env.EXPO_PUBLIC_API_BASE_URL||'http://10.0.2.2:5000').replace(/\/+$/,'');
+const BASE_URL=(process.env.EXPO_PUBLIC_API_URL||process.env.EXPO_PUBLIC_API_BASE_URL||'http://10.0.2.2:5000').replace(/\/+$/,'');
 const API_KEY=process.env.EXPO_PUBLIC_API_KEY;
 
 async function request(path,options={}){

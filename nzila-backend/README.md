@@ -16,6 +16,11 @@ npm run dev
 ```
 Check `http://localhost:5000/health`.
 
+## Deploy to Render
+The repository includes a `render.yaml` Blueprint at its root. In Render, create a Blueprint from the app repository and set `MONGODB_URI` when prompted. Render generates `API_KEY` for the backend. The service uses `nzila-backend` as its root directory, runs `npm install` and `npm start`, and checks `/health`.
+
+After deployment, copy the service URL and set `EXPO_PUBLIC_API_URL` and `EXPO_PUBLIC_API_KEY` in the EAS `preview` environment. In Atlas Network Access, allow the Render service's outbound IP addresses. The API key is bundled into the APK and can be extracted, so this shared-key setup is suitable only for private testing, not distribution to untrusted users.
+
 ## Endpoints
 All `/api/*` endpoints require `x-api-key` header (local development only).
 
